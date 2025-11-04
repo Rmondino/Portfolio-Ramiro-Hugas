@@ -1,33 +1,39 @@
 /*===== MENU SHOW Y HIDDEN =====*/
 const navMenu = document.getElementById('nav-menu'),
     toggleMenu = document.getElementById('nav-toggle'),
-    closeMenu = document.getElementById('nav-close')
+    closeMenu = document.getElementById('nav-close');
+
+const navOverlay = document.querySelector('.nav-overlay');
 
 /*===== MENU SHOW =====*/
 toggleMenu.addEventListener('click', () => {
-    navMenu.classList.add('show')
-})
-
+    navMenu.classList.add('show');
+    navOverlay.classList.add('active');
+});
 
 /*===== MENU HIDDEN =====*/
 if (closeMenu) {
     closeMenu.addEventListener('click', () => {
-        navMenu.classList.remove('show')
-    })
+        navMenu.classList.remove('show');
+        navOverlay.classList.remove('active');
+    });
 }
 
 /*===== REMOVE MENU MOBILE Y ACTIVAR LINK =====*/
-const navLink = document.querySelectorAll('.nav__link')
+const navLink = document.querySelectorAll('.nav__link');
 
 function linkAction() {
-    // quitar active de todos
-    navLink.forEach(n => n.classList.remove('active'))
-    // agregar active al link clickeado
-    this.classList.add('active')
-    // cerrar el menú en mobile
-    navMenu.classList.remove('show')
+    navLink.forEach(n => n.classList.remove('active'));
+    this.classList.add('active');
     
+    navMenu.classList.remove('show');
+    navOverlay.classList.remove('active'); // 🔥 cerrar blur también
 }
 
-// aquí está lo que faltaba 👇
-navLink.forEach(n => n.addEventListener('click', linkAction))
+navLink.forEach(n => n.addEventListener('click', linkAction));
+
+/*===== CERRAR MENU CLICKEANDO EL BORROSO =====*/
+navOverlay.addEventListener('click', () => {
+    navMenu.classList.remove('show');
+    navOverlay.classList.remove('active');
+});
