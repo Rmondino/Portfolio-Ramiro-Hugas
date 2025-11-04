@@ -14,25 +14,17 @@
         <nav class="nav" id="nav-menu">
             <div class="nav__content bd-grid" >
                 <ion-icon name="close-outline" class="nav__close" id="nav-close"></ion-icon>
-                <div class="nav__perfil">
-                    <div class="nav__img">
-                        <img src="assets/img/IMG_9337.PNG" alt="">
-                    </div>
-                    <div>
-                        <a href="#" class="nav__name">Ramiro Hugas</a>
-                        <span class="nav__profesion">Web designer</span>
-                    </div>
-                </div>
+                
 
             
 
                 <div class="nav__menu">
                     <ul class="nav__list">
-                        <li class="nav__item"><a href="#" class="nav__link active">Home</a></li>
-                        <li class="nav__item"><a href="#" class="nav__link active">Sobre mi</a></li>
-                        <li class="nav__item"><a href="#" class="nav__link active">Proyectos</a></li>
-                        <li class="nav__item"><a href="#" class="nav__link active">Habilidades</a></li>
-                        <li class="nav__item"><a href="#" class="nav__link active">Contacto</a></li>
+                        <li class="nav__item"><a href="#home" class="nav__link active">Home</a></li>
+                        <li class="nav__item"><a href="#about" class="nav__link active">Sobre mi</a></li>
+                        <li class="nav__item"><a href="#projects" class="nav__link active">Proyectos</a></li>
+                        <li class="nav__item"><a href="#skills" class="nav__link active">Habilidades</a></li>
+                        <li class="nav__item"><a href="#contact" class="nav__link active">Contacto</a></li>
                     </ul>
                 </div>
                 <div class="nav__social">
@@ -45,6 +37,89 @@
 
         </nav>
     </header>
+    <div class="nav-overlay"></div>
+
+    <!-- HOME -->
+    <section class="home" id="home">
+    <div class="home__container bd-grid">
+
+        <!-- Bloque de texto -->
+        <div class="home__data">
+            <h1 class="home__title">Hola👋soy <span>Ramiro</span> , </h1>
+            <p class="home__subtitle">
+                Soy desarrollador apasionado por crear soluciones digitales eficientes que resuelven problemas reales y
+                mejoran la experiencia de usuario.
+            </p>
+
+            <div class="nav__social">
+                <a href="#" class="nav__social-icon"><ion-icon name="logo-linkedin"></ion-icon></a>
+                <a href="#" class="nav__social-icon"><ion-icon name="logo-github"></ion-icon></a>
+                <a href="#" class="nav__social-icon"><ion-icon name="logo-instagram"></ion-icon></a>
+            </div>
+        </div>
+
+        <!-- Imagen -->
+        <div class="home__img">
+            <img src="assets/img/IMG_9985.PNG" alt="">
+        </div>
+    </div>
+    </section>
+
+    
+    <!-- SOBRE MI -->
+    <section class="about" id="about">
+        <div class="container bd-grid">
+            <h2 class="section-title">Sobre mí</h2>
+            <p>
+                <p>Soy más que un desarrollador: disfruto socializar, aprender de otras personas y construir buenas relaciones en el trabajo. Me comunico con claridad, colaboro activamente en equipos multidisciplinarios y aporto energía y organización para que los proyectos avancen de manera eficiente y agradable.</p>
+            </p>
+
+        </div>
+    </section>
+    
+    <!-- PROYECTOS -->
+    <section class="projects" id="projects">
+        <div class="container bd-grid">
+            <h2 class="section-title-white">Proyectos</h2>
+    
+            <!-- Cards de proyectos -->
+            <div class="projects__container">
+                <div class="project__item">Maqueta Proyecto 1</div>
+                <div class="project__item">Maqueta Proyecto 2</div>
+                <div class="project__item">Maqueta Proyecto 3</div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- HABILIDADES -->
+    <section class="skills" id="skills">
+        <div class="container bd-grid">
+            <h2 class="section-title">Habilidades</h2>
+            <div class="Habilidades">
+                <ion-icon name="logo-css3" class="Habilidades-Icon"></ion-icon>
+                <ion-icon name="logo-html5" class="Habilidades-Icon"></ion-icon>
+                <ion-icon name="logo-javascript" class="Habilidades-Icon"></ion-icon>
+                <ion-icon name="logo-python" class="Habilidades-Icon"></ion-icon>
+                
+
+            </div>
+        </div>
+    </section>
+    
+    <!-- CONTACTO -->
+    <section class="contact" id="contact">
+        <div class="container bd-grid">
+            <h2 class="section-title-white">Contacto</h2>
+            <p>Email: Ramiroh@example.com</p>
+            <p>Ubicado en Mendoza, Argentina</p>
+        </div>
+    </section>
+    
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2025 Ramiro Hugas - Portfolio</p>
+    </footer>
+
     <!-- IONICONS -->
     <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
     <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
